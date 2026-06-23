@@ -1,0 +1,124 @@
+{
+  "project_name": "url_shortener_with_analytics",
+  "description": "Aplicación web completa de acortador de URLs con analytics utilizando Python Flask. Incluye backend con rutas REST API, base de datos SQLite con SQLAlchemy y autenticación con sesiones; frontend con templates Jinja2, AJAX para operaciones y diseño responsive.",
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python",
+    "Flask",
+    "SQLAlchemy",
+    "SQLite"
+  ],
+  "tasks": [
+    {
+      "title": "Crear estructura de carpetas",
+      "description": "Crear la estructura de carpetas del proyecto: /app, /templates, /static, archivos __init__.py y requeridos dentro de /app.",
+      "assigned_to": "backend_expert",
+      "dependencies": [],
+      "priority": 1
+    },
+    {
+      "title": "Configurar entorno virtual y requirements.txt",
+      "description": "Crear un entorno virtual e instalar Flask, SQLAlchemy, gunicorn en requirements.txt.",
+      "assigned_to": "tools_api_agent",
+      "dependencies": [
+        "task_001"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Configurar .env.example",
+      "description": "Crear archivo .env.example con variables de entorno necesarias: FLASK_APP, SECRET_KEY.",
+      "assigned_to": "tools_api_agent",
+      "dependencies": [
+        "task_001"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Configurar base de datos SQLite y modelos SQLAlchemy",
+      "description": "Crear archivo models.py dentro de /app con la definición de las tablas: URL (id, original_url, short_url, created_at), AccessLog (id, url_id, access_time).",
+      "assigned_to": "database_expert",
+      "dependencies": [
+        "task_001"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Implementar rutas REST API",
+      "description": "Crear archivo routes.py dentro de /app con las rutas: GET /api/urls, POST /api/urls, DELETE /api/urls/<id>. Implementar CRUD para URLs.",
+      "assigned_to": "backend_expert",
+      "dependencies": [
+        "task_001",
+        "task_003"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Implementar autenticación con sesiones",
+      "description": "Modificar archivo __init__.py dentro de /app para configurar sesión Flask y crear rutas: GET /login, POST /login, GET /logout.",
+      "assigned_to": "backend_expert",
+      "dependencies": [
+        "task_001"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Crear HTML base",
+      "description": "Crear index.html dentro de /templates con estructura básica: encabezado, formulario para acortar URLs, tabla para listar URLs.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [],
+      "priority": 3
+    },
+    {
+      "title": "Diseñar estilos CSS",
+      "description": "Crear styles.css dentro de /static con diseño moderno: formularios responsivos, tablas bien organizadas, botones atractivos.",
+      "assigned_to": "ui_expert",
+      "dependencies": [
+        "task_006"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar lógica AJAX en JavaScript",
+      "description": "Crear script.js dentro de /static con funciones AJAX para enviar solicitudes a la API REST: acortar URLs, listar URLs.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_006",
+        "task_005"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar analytics en backend",
+      "description": "Modificar archivo models.py para incluir log de accesos y modificar routes.py para registrar cada acceso a una URL.",
+      "assigned_to": "backend_expert",
+      "dependencies": [
+        "task_004"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Integrar analytics en frontend",
+      "description": "Modificar index.html para mostrar estadísticas de accesos por URL utilizando la información del backend.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_007",
+        "task_004"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "README",
+      "description": "Crear README.md con descripción del proyecto, guía de instalación, estructura de carpetas y ejemplos de uso.",
+      "assigned_to": "writer_agent",
+      "dependencies": [
+        "task_001",
+        "task_002",
+        "task_003"
+      ],
+      "priority": 4
+    }
+  ]
+}

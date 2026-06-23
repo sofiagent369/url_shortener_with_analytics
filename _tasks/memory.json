@@ -1,0 +1,13 @@
+{
+  "context": [],
+  "decisions": [],
+  "file_map": {
+    "backend_expert": [
+      "app/__init__.py",
+      "app/routes.py",
+      "app/models.py",
+      "templates/index.html",
+      "static/styles.css"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "url_shortener_with_analytics",
+  "display_name": "url_shortener_with_analytics",
+  "description": "Aplicación web completa de acortador de URLs con analytics utilizando Python Flask. Incluye backend con rutas REST API, base de datos SQLite con SQLAlchemy y autenticación con sesiones; frontend con templates Jinja2, AJAX para operaciones y diseño responsive.",
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python",
+    "Flask",
+    "SQLAlchemy",
+    "SQLite"
+  ],
+  "created_at": "2026-06-24T00:20:06.390728",
+  "created_by": "Bot_Ant Multi-Agent System",
+  "version": "1.0.0",
+  "status": "in_development",
+  "portable": true,
+  "notes": "Este proyecto es portable. Puedes mover la carpeta completa a otro equipo."
+}
